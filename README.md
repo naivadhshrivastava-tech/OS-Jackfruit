@@ -19,8 +19,8 @@ The project demonstrates core Operating Systems concepts such as process managem
 
 | Name                    | SRN           |
 | ----------------------- | ------------- |
-| **Krishna H zalavadiya**| PES2UG24CS235 |
-| **Krish Gupta**         | PES2UG24CS233 |
+| **Naivadh Shrivastava**| PES2UG24CS297 |
+| **Medha Singh**         | PES2UG24CS274 |
 
 ---
 
